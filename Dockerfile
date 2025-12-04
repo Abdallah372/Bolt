@@ -24,4 +24,6 @@ RUN npm install
 
 COPY . .
 
+RUN mkdir -p logs
+
 CMD ["node", "bot.js"]
