@@ -1,0 +1,6 @@
+node_modules
+.env
+.wwebjs_cache
+logs
+*.log
+.DS_Store
