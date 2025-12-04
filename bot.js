@@ -18,7 +18,11 @@ fs.readdirSync(commandsPath).forEach((file) => {
 
 console.log("✔ Loaded commands:", [...commands.keys()]);
 
-const client = new Client();
+const client = new Client({
+  puppeteer: {
+    args: ["--no-sandbox", "--disable-setuid-sandbox"],
+  },
+});
 
 // QR
 client.on("qr", (qr) => {
